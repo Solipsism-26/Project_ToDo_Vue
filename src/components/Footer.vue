@@ -1,5 +1,5 @@
 <template>
   <footer class="footer">
-    <small>2025 My Vue App - Belajar itu Seru</small>
+    <small>©2025 Dashboard</small>
   </footer>
 </template>
